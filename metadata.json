@@ -1,0 +1,6 @@
+{
+  "name": "Local PDF Prep",
+  "description": "Privacy-first browser workbench to inspect, OCR, search, clean, crop, and package PDF content locally before sending it to an LLM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
